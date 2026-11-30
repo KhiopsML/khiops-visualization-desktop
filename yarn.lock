@@ -3446,15 +3446,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lucide/angular@npm:^1.77.0":
-  version: 1.77.0
-  resolution: "@lucide/angular@npm:1.77.0"
+"@lucide/angular@npm:^1.82.0":
+  version: 1.82.0
+  resolution: "@lucide/angular@npm:1.82.0"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
     "@angular/common": ">=17.0.0"
     "@angular/core": ">=17.0.0"
-  checksum: 10c0/56527cccf9bad9f3ede00156325bdfd35edc5745d6c3d27c1d381afc19b99125672619ea1cb351d7644c70cad47df83ec6642fe1fec44bffc2df5e6c3922bd12
+  checksum: 10c0/62a64a41529059026f3ff9161580f1933447f34e66b728e80793fed694d852b2b6051fb11156e0c683bfd9c0774b499891d8d6da26979b98ab0f709811a9d877
   languageName: node
   linkType: hard
 
@@ -10611,7 +10611,7 @@ __metadata:
     "@electron/remote": "npm:^2.1.4"
     "@fontsource/jetbrains-mono": "npm:5.3.0"
     "@fontsource/poppins": "npm:^5.3.0"
-    "@lucide/angular": "npm:^1.77.0"
+    "@lucide/angular": "npm:^1.82.0"
     "@ngx-translate/core": "npm:^18.1.0"
     "@ngx-translate/http-loader": "npm:^18.1.0"
     "@playwright/test": "npm:^1.65.1"
